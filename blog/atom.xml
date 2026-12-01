@@ -35,7 +35,7 @@
 <span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">type</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;blob&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;src/main.go&quot;</span><span class="w"> </span><span class="p">},</span>
 <span class="p">]</span>
 </pre></div>
-<p>But AWK only has one collection type, the associative array. <a href="https://pubs.opengroup.org/onlinepubs/9699919799/utilities/awk.html">POSIX AWK</a> doesn't support nested arrays either. Unless I want to reply on GNU AWK (I don't), I can't do this:</p>
+<p>But AWK only has one collection type, the associative array. <a href="https://pubs.opengroup.org/onlinepubs/9699919799/utilities/awk.html">POSIX AWK</a> doesn't support nested arrays either. Unless I want to rely on GNU AWK (I don't), I can't do this:</p>
 <div class="hll"><pre><span></span><span class="nx">files</span><span class="p">[</span><span class="nx">i</span><span class="p">][</span><span class="s2">&quot;type&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="nx">type</span>
 <span class="nx">files</span><span class="p">[</span><span class="nx">i</span><span class="p">][</span><span class="s2">&quot;path&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="nx">path</span>
 </pre></div>
@@ -45,7 +45,7 @@
 </pre></div>
 <aside>
   <p>
-    There are lots of different AWKs. BSD-derived systems including macOS come with nawk, also known as the One True AWK as it's maintained by Brian Kernighan (the K in AWK) and others.
+    There are lots of different AWKs. BSD-derived systems including macOS come with nawk, also known as the One True AWK as it's maintained by Brian Kernighan (one of the original authors and the K in AWK) and others.
   </p>
   <p>
   GNU AWK (or gawk) is also common and, as you'd expect from the FSF, has many, many, <em>many</em> extra features.
